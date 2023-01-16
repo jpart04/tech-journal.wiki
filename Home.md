@@ -1,8 +1,3 @@
 # Jackson's Tech Journal
-***
-## Course Journal
+## Course Selection
 * [[NET-150-04]]
-
-***
-
-# Topics
