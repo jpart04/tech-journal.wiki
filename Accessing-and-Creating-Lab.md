@@ -1,1 +1,1 @@
-* VMWare Horizion Link: [Link](http://www.viewportal.champlain.edu)
+* VMWare Horizion Link: [Link](viewportal.champlain.edu)
