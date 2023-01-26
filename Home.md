@@ -5,5 +5,5 @@
 * [[SYS-140-01]]
 ## Info
 * Windows password: Ch@mpl@1n!22
-* SYS IP Adress: 192.168.3.104
-* NET IP Adress: 192.168.3.108
+* SYS IP Address: 192.168.3.104
+* NET IP Address: 192.168.3.108
