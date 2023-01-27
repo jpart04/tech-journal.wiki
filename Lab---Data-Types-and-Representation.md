@@ -4,3 +4,6 @@ We used the hex editor [https://hexed.it/](https://hexed.it/) to see the differe
 ## Game Links
 * [Flippy Bit](https://flippybitandtheattackofthehexadecimalsfrombase16.com/)
 * [Cisco Binary Game](https://learningcontent.cisco.com/games/binary/index.html)
+
+## Problems
+* I struggled a lot with the hex game. It took me a while just to get to the high score of 3. I think it's definitely a good idea to review how it works even if I wont be needing to calculate it manually a lot. 
