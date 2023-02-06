@@ -1,0 +1,4 @@
+## Summary
+In this lab, we practiced the idea of access control. We started with creating basic web pages in our computers and trying to reach those from other computers around us or virtual machines. We then moved on to working with the firewall. We created a new rule for the firewall which essentially blocked all the traffic coming in and then tested that by trying to reaccess the web pages. There was another section however I missed class and couldn't finish it.
+## Problems
+The only major problem I ran into was with trying to setup the firewall rule. I was struggling at first but it was mainly just a big issue with the interface and not knowing how things worked. I was able to figure it out though.
