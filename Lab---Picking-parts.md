@@ -1,0 +1,2 @@
+## Summary
+In this lab we were given several programs and the specifications needed to run them. We then browsed various websites pretty much building a computer within a set budget that is able to run the programs given. We would pick the CPU, CPU Cooler, Case, RAM, Video Card, Power Supply, all of it. We also got to choose a video game of our choice and look up its requirements, then just like we did with the programs we would create a computer that followed the specifications needed for it.
