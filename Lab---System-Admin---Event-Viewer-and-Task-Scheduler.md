@@ -1,0 +1,2 @@
+### Explain how someone might use the Task Scheduler maliciously. 
+Someone could use the task schedular to launch a program that contains malicious code when another program is open. This could allow it access to that program, or it could have the code run very late at night so the user isn't on the computer to notice. There are a lot of possibilities, these are just two that came to mind first.
