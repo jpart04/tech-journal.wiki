@@ -1,2 +1,4 @@
 ### Explain how someone might use the Task Scheduler maliciously. 
 Someone could use the task schedular to launch a program that contains malicious code when another program is open. This could allow it access to that program, or it could have the code run very late at night so the user isn't on the computer to notice. There are a lot of possibilities, these are just two that came to mind first.
+### How might the Event Viewer be useful when investigating a security incident?
+With the event viewer you can list all of the information pertaining to security events. This will give you a surplus of information to review and locations of where it happened, and a brief summary of what happened. This is a core tool to looking at what occurred, when it occurred and where it occurred.
