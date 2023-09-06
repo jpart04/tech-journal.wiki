@@ -3,6 +3,7 @@
 * [[NET-150-04]]
 * [[SEC-250-04]]
 * [[SYS-140-01]]
+* [[SYS-255-03]]
 ## Info
 * vCenter: [https://vcenter02.cyber.local/](https://vcenter02.cyber.local/)
 * Windows password: Ch@mpl@1n!22
