@@ -1,0 +1,5 @@
+# Lab 03 | Linux
+# Summary
+In this lab we set up our dhcp server. Luckily this wasn't too difficult as I had experience from using CentOS in another class. I did however use nmtgui for the first time and that helped me a lot. Basically we set up the network properties correctly and then ran a series of test pings and other things to make sure it worked correctly. I even made a reverse lookup for the dhcp on the ad since I learned that in the last lab. After all that was set up I looked up some new linux commands to learn and messed around with ssh to see that you can connect to the dhcp remotely which is pretty interesting.
+# Problems
+The only problem I really ran into was setting up the network on the dhcp correctly. I kept running into issues but then I just went back and realized I didnt set the mask correctly... once that was fixed it was all smooth sailing from there.
